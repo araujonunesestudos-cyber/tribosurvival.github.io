@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-book grátis: 15 Dias com o David · Tribo Survival</title>
+<meta name="description" content="Baixe grátis o e-book 15 Dias com o David, da Tribo Survival: 15 quadrinhos com o que fazer quando tudo para.">
+<meta property="og:title" content="E-book grátis: 15 Dias com o David">
+<meta property="og:description" content="15 dias, 15 lições de preparo. Cadastre-se e receba no seu e-mail.">
+<meta property="og:image" content="https://araujonunesestudos-cyber.github.io/tribosurvival/img/ebook-capa.jpg">
+<meta property="og:url" content="https://araujonunesestudos-cyber.github.io/tribosurvival/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b2a17">
+<link rel="icon" href="img/icone.png">
+<style>
+  :root{
+    --verde:#0f4d29; --verde-esc:#0b2a17; --noite:#07130c; --lima:#8fd14f;
+    --amarelo:#f5c518; --laranja:#ff8a1f; --creme:#f4ecd8; --texto:#e9efe6; --cinza:#9fb3a6;
+    --borda:rgba(245,197,24,.28);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--texto);
+    background:radial-gradient(1200px 700px at 75% -10%,rgba(255,138,31,.18),transparent 60%),
+               radial-gradient(900px 600px at 0% 30%,rgba(143,209,79,.10),transparent 60%),var(--noite);
+    line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .faixa{background:repeating-linear-gradient(-45deg,var(--amarelo) 0 14px,#111 14px 28px);height:8px}
+  header{max-width:1120px;margin:0 auto;padding:18px 20px;display:flex;align-items:center;gap:12px}
+  header img{width:46px;height:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
+  header b{letter-spacing:.18em;font-size:14px;color:var(--amarelo)}
+  header span{font-size:12px;color:var(--cinza);letter-spacing:.3em;display:block}
+
+  .heroi{max-width:1120px;margin:0 auto;padding:14px 20px 40px;display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+  .selo{display:inline-flex;align-items:center;gap:8px;background:rgba(245,197,24,.12);border:1px solid var(--borda);
+    color:var(--amarelo);font-weight:700;font-size:13px;letter-spacing:.08em;padding:6px 12px;border-radius:999px;text-transform:uppercase}
+  h1{font-size:clamp(34px,5.2vw,58px);line-height:1.04;margin:16px 0 14px;font-weight:900;letter-spacing:-.01em}
+  h1 em{font-style:normal;color:var(--amarelo)}
+  .sub{font-size:clamp(16px,1.9vw,19px);color:#cfdccf;max-width:560px}
+  .lista{list-style:none;margin:22px 0 26px;display:grid;gap:10px}
+  .lista li{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+  .lista li::before{content:"";flex:0 0 22px;height:22px;margin-top:1px;border-radius:6px;
+    background:var(--lima) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.2 4.2L19 7' fill='none' stroke='%2307130c' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+  .capa{position:relative;display:flex;justify-content:center}
+  .capa::before{content:"";position:absolute;inset:8% 6% 4%;background:radial-gradient(closest-side,rgba(255,138,31,.55),transparent);filter:blur(30px)}
+  .livro{position:relative;width:min(370px,80vw);aspect-ratio:2/3;border-radius:6px 14px 14px 6px;overflow:hidden;
+    box-shadow:-14px 0 0 -6px #0a1d10, 0 30px 60px rgba(0,0,0,.7), inset 0 0 0 1px rgba(255,255,255,.06);transform:rotate(-3deg)}
+  .livro img.fundo{width:100%;height:100%;object-fit:cover;display:block}
+  .livro .topo{position:absolute;left:0;right:0;top:0;padding:22px 18px 30px;text-align:center;
+    background:linear-gradient(#000 40%,transparent)}
+  .livro .topo img{width:84px}
+  .livro .topo h3{font-size:30px;line-height:1;font-weight:900;margin-top:6px;color:#fff;text-shadow:0 3px 0 #000}
+  .livro .topo h3 span{color:var(--amarelo);display:block;font-size:20px;letter-spacing:.08em}
+  .livro .lombada{position:absolute;left:0;top:0;bottom:0;width:10px;background:linear-gradient(90deg,rgba(0,0,0,.6),transparent)}
+  .gratis{position:absolute;right:-6px;bottom:28px;background:var(--amarelo);color:#111;font-weight:900;
+    padding:10px 14px;border-radius:10px;transform:rotate(6deg);box-shadow:0 10px 24px rgba(0,0,0,.5);font-size:15px}
+
+  .botao{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;text-decoration:none;
+    background:linear-gradient(180deg,#ffd43b,var(--amarelo));color:#111;font-weight:900;font-size:17px;
+    padding:16px 26px;border-radius:14px;box-shadow:0 6px 0 #a67f00,0 14px 30px rgba(245,197,24,.25);transition:transform .12s,box-shadow .12s}
+  .botao:hover{transform:translateY(-2px)}
+  .botao:active{transform:translateY(3px);box-shadow:0 2px 0 #a67f00}
+  .botao.zap{background:linear-gradient(180deg,#36d971,#1faa52);color:#fff;box-shadow:0 6px 0 #11733a,0 14px 30px rgba(31,170,82,.3)}
+  .nota{font-size:13px;color:var(--cinza);margin-top:10px}
+
+  section{max-width:1120px;margin:0 auto;padding:46px 20px}
+  h2{font-size:clamp(26px,3.4vw,36px);font-weight:900;line-height:1.1;margin-bottom:8px}
+  h2 em{font-style:normal;color:var(--amarelo)}
+  .lead{color:#c3d1c5;max-width:640px;margin-bottom:26px}
+  .quadros{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .quadros figure{background:#0e1f14;border:1px solid rgba(255,255,255,.07);border-radius:14px;overflow:hidden}
+  .quadros img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+  .quadros figcaption{padding:10px 12px;font-size:14px;color:#cfdccf}
+  .quadros figcaption b{color:var(--amarelo);display:block;font-size:12px;letter-spacing:.12em}
+
+  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .passo{background:linear-gradient(180deg,#10261a,#0b1c12);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:20px}
+  .passo i{font-style:normal;display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--verde);
+    color:var(--amarelo);font-weight:900;border:1px solid var(--borda);margin-bottom:10px}
+  .passo h4{font-size:17px;margin-bottom:4px}
+  .passo p{color:#b9c8bc;font-size:15px}
+
+  .cadastro{max-width:1120px;margin:0 auto 60px;padding:0 20px}
+  .caixa{display:grid;grid-template-columns:.9fr 1.1fr;border-radius:22px;overflow:hidden;border:1px solid var(--borda);
+    background:linear-gradient(135deg,#123a22,#0b2415);box-shadow:0 30px 80px rgba(0,0,0,.55)}
+  .caixa .lado{padding:34px;background:url("img/ebook-09.jpg") center/cover;position:relative;min-height:320px}
+  .caixa .lado::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,19,12,.25),rgba(7,19,12,.92))}
+  .caixa .lado div{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+  .caixa .lado img{width:74px;margin-bottom:12px}
+  .caixa .lado h3{font-size:26px;line-height:1.1;font-weight:900}
+  .caixa .lado p{color:#cfdccf;margin-top:8px}
+  form,.pronto{padding:34px}
+  .campo{margin-bottom:14px}
+  label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+  input[type=text],input[type=email],input[type=tel],input[type=number]{width:100%;font:inherit;font-size:16px;color:#fff;
+    background:rgba(0,0,0,.35);border:1.5px solid rgba(255,255,255,.14);border-radius:12px;padding:13px 14px;outline:none;transition:border .15s,box-shadow .15s}
+  input:focus{border-color:var(--amarelo);box-shadow:0 0 0 4px rgba(245,197,24,.15)}
+  input.erro{border-color:#ff6b5a}
+  .msg-erro{color:#ff8b7d;font-size:13px;margin-top:5px;min-height:0}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .aceite{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#b9c8bc;margin:6px 0 18px}
+  .aceite input{width:18px;height:18px;margin-top:2px;accent-color:var(--amarelo);flex:0 0 auto}
+  form .botao{width:100%}
+  .pronto{display:none;text-align:center}
+  .pronto .ok{width:72px;height:72px;border-radius:50%;margin:4px auto 14px;display:grid;place-items:center;background:var(--lima);color:#07130c;font-size:38px;font-weight:900}
+  .pronto h3{font-size:28px;font-weight:900;line-height:1.1}
+  .pronto p{color:#cfdccf;margin:10px auto 18px;max-width:440px}
+  .barra{height:8px;background:rgba(255,255,255,.1);border-radius:99px;overflow:hidden;margin:16px auto 6px;max-width:380px}
+  .barra span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--lima),var(--amarelo))}
+  .alerta{display:flex;gap:10px;text-align:left;background:rgba(245,197,24,.1);border:1px solid var(--borda);border-radius:12px;padding:12px 14px;font-size:14px;margin-top:18px}
+
+  footer{border-top:1px solid rgba(255,255,255,.08);padding:26px 20px 40px;text-align:center;color:var(--cinza);font-size:13px}
+  footer nav{display:flex;gap:18px;justify-content:center;margin-bottom:10px;flex-wrap:wrap}
+  footer a{text-decoration:none;color:#cfdccf}
+  footer a:hover{color:var(--amarelo)}
+
+  .aparece{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+  .aparece.vis{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.aparece{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+  @media (max-width:860px){
+    .heroi{grid-template-columns:1fr;gap:26px;text-align:center}
+    .heroi .sub{margin:0 auto}.lista{justify-items:center}.lista li{text-align:left}
+    .capa{order:-1}.livro{width:min(270px,70vw)}
+    .quadros{grid-template-columns:repeat(2,1fr)}
+    .passos{grid-template-columns:1fr}
+    .caixa{grid-template-columns:1fr}.caixa .lado{min-height:200px}
+    form,.pronto{padding:24px}
+  }
+</style>
+</head>
+<body>
+<div class="faixa"></div>
+<header>
+  <img src="img/logo.png" alt="Logo da Tribo Survival">
+  <div><b>TRIBO</b><span>SURVIVAL</span></div>
+</header>
+
+<main>
+  <div class="heroi">
+    <div>
+      <span class="selo">📘 E-book gratuito</span>
+      <h1>Quando tudo para,<br>você sabe o que fazer nos <em>próximos 15 dias?</em></h1>
+      <p class="sub">O David reuniu o que aprendeu em anos de preparo em 15 quadrinhos, um por dia, com o que fazer quando falta luz, água e sinal.</p>
+      <ul class="lista">
+        <li>15 lições curtas e ilustradas, uma por dia</li>
+        <li>Água, comida, gás, luz, notícias, enchente e nós</li>
+        <li>Coisas simples, que dá para fazer em casa</li>
+      </ul>
+      <a class="botao" href="#cadastro">Quero meu e-book grátis ↓</a>
+      <p class="nota">Leva 30 segundos. Chega no seu e-mail.</p>
+    </div>
+    <div class="capa">
+      <div class="livro">
+        <img class="fundo" src="img/ebook-capa.jpg" alt="Capa do e-book: o David com a mochila e uma lanterna">
+        <div class="lombada"></div>
+        <div class="topo">
+          <img src="img/logo.png" alt="">
+          <h3>15 DIAS<span>COM O DAVID</span></h3>
+        </div>
+      </div>
+      <div class="gratis">GRÁTIS</div>
+    </div>
+  </div>
+
+  <section class="aparece">
+    <h2>Um quadrinho por dia. <em>Tudo prático.</em></h2>
+    <p class="lead">Nada de teoria. Cada dia é uma situação real, ilustrada no traço da série, com o passo a passo para resolver.</p>
+    <div class="quadros">
+      <figure><img src="img/ebook-01.jpg" alt="Quadrinho do dia 1" loading="lazy"><figcaption><b>DIA 1</b>O kit das primeiras 72 horas</figcaption></figure>
+      <figure><img src="img/ebook-05.jpg" alt="Quadrinho do dia 5" loading="lazy"><figcaption><b>DIA 5</b>Duas gotas por litro</figcaption></figure>
+      <figure><img src="img/ebook-09.jpg" alt="Quadrinho do dia 9" loading="lazy"><figcaption><b>DIA 9</b>Fumaça que não se vê</figcaption></figure>
+      <figure><img src="img/ebook-15.jpg" alt="Quadrinho do dia 15" loading="lazy"><figcaption><b>DIA 15</b>Dois nós que resolvem quase tudo</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="aparece">
+    <h2>Como receber</h2>
+    <p class="lead">Três passos e o e-book é seu.</p>
+    <div class="passos">
+      <div class="passo"><i>1</i><h4>Faça o cadastro</h4><p>Nome, WhatsApp, e-mail e idade. Só isso.</p></div>
+      <div class="passo"><i>2</i><h4>Entre na Tribo</h4><p>Você vai direto para o grupo da Tribo no WhatsApp.</p></div>
+      <div class="passo"><i>3</i><h4>Receba o e-book</h4><p>O link chega no seu e-mail e fica fixado no grupo.</p></div>
+    </div>
+  </section>
+
+  <div class="cadastro aparece" id="cadastro">
+    <div class="caixa">
+      <div class="lado"><div>
+        <img src="img/logo.png" alt="">
+        <h3>Entre para a Tribo</h3>
+        <p>Receba o e-book e as dicas do David em primeira mão.</p>
+      </div></div>
+
+      <div>
+        <form id="form" novalidate>
+          <div class="campo">
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Como você se chama?" required>
+            <div class="msg-erro" id="e-nome"></div>
+          </div>
+          <div class="campo">
+            <label for="zap">Seu WhatsApp com DDD</label>
+            <input type="tel" id="zap" name="zap" autocomplete="tel-national" inputmode="numeric" placeholder="(11) 91234-5678" required>
+            <div class="msg-erro" id="e-zap"></div>
+          </div>
+          <div class="duas">
+            <div class="campo">
+              <label for="email">Seu e-mail</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="voce@email.com" required>
+              <div class="msg-erro" id="e-email"></div>
+            </div>
+            <div class="campo">
+              <label for="idade">Sua idade</label>
+              <input type="number" id="idade" name="idade" min="5" max="110" inputmode="numeric" placeholder="Ex.: 32" required>
+              <div class="msg-erro" id="e-idade"></div>
+            </div>
+          </div>
+          <label class="aceite"><input type="checkbox" id="aceite" required>
+            <span>Aceito receber o e-book e mensagens da Tribo Survival por e-mail e WhatsApp. Meus dados não são vendidos nem passados a ninguém, e posso pedir para sair quando quiser.</span></label>
+          <div class="msg-erro" id="e-aceite" style="margin:-10px 0 12px"></div>
+          <button class="botao" type="submit" id="enviar">Quero meu e-book grátis</button>
+          <p class="nota" style="text-align:center">🔒 Cadastro seguro. Sem spam.</p>
+        </form>
+
+        <div class="pronto" id="pronto" role="status" aria-live="polite">
+          <div class="ok">✓</div>
+          <h3>Cadastro feito, <span id="primeiro">Tribo</span>!</h3>
+          <p><b>Falta só um passo:</b> entre no grupo da Tribo no WhatsApp. O link do e-book fica fixado lá dentro e também foi para o seu e-mail.</p>
+          <a class="botao zap" id="ir-grupo" href="https://chat.whatsapp.com/JawqEok2pjwGI7hZbgQPoh" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+            Entrar no grupo da Tribo
+          </a>
+          <div class="barra"><span id="barra"></span></div>
+          <p class="nota" id="contagem">Abrindo o grupo…</p>
+          <div class="alerta"><span>⚠️</span><span>Sem entrar no grupo você não recebe as próximas partes nem as novidades. Se o e-mail não chegar em alguns minutos, olhe a caixa de spam ou promoções.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <nav>
+    <a href="https://www.instagram.com/tribosurvival" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.tiktok.com/@tribosurvival" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://linktr.ee/tribosurvival" target="_blank" rel="noopener">Todos os links</a>
+  </nav>
+  © Tribo Survival · Conteúdo educativo de preparo para emergências.
+</footer>
+
+<script>
+(function(){
+  // Para onde vão os dados: o formulário do Google da Tribo (as respostas caem na planilha dele)
+  var FORM = "https://docs.google.com/forms/d/e/1FAIpQLSd4R37s0jBX4dVipGp2w5jkoSvf0zb7EJLU7c_rqv82-aF8yQ/formResponse";
+  var CAMPOS = {nome:"entry.323807283", zap:"entry.2099053605", email:"entry.1555848412", idade:"entry.156997134"};
+  var GRUPO = "https://chat.whatsapp.com/JawqEok2pjwGI7hZbgQPoh";
+
+  var $ = function(id){return document.getElementById(id)};
+  var form = $("form"), botao = $("enviar");
+
+  // Máscara do WhatsApp
+  $("zap").addEventListener("input", function(){
+    var d = this.value.replace(/\D/g,"");
+    if (d.length > 11 && d.indexOf("55") === 0) d = d.slice(2);
+    d = d.slice(0,11);
+    var f = d;
+    if (d.length > 2) f = "(" + d.slice(0,2) + ") " + d.slice(2);
+    if (d.length > 6) f = "(" + d.slice(0,2) + ") " + d.slice(2, d.length === 11 ? 7 : 6) + "-" + d.slice(d.length === 11 ? 7 : 6);
+    this.value = f;
+  });
+
+  function erro(campo, msg){
+    var el = $(campo); if (el && el.tagName === "INPUT") el.classList.toggle("erro", !!msg);
+    $("e-" + campo).textContent = msg || "";
+    return !msg;
+  }
+
+  function validar(){
+    var ok = true, v;
+    v = $("nome").value.trim();
+    ok = erro("nome", v.length < 2 ? "Escreva seu nome." : "") && ok;
+    v = $("zap").value.replace(/\D/g,"");
+    ok = erro("zap", (v.length < 10 || v.length > 11) ? "Digite o WhatsApp com DDD, ex.: (11) 91234-5678." : "") && ok;
+    v = $("email").value.trim();
+    ok = erro("email", !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? "Digite um e-mail válido." : "") && ok;
+    v = parseInt($("idade").value, 10);
+    ok = erro("idade", (isNaN(v) || v < 5 || v > 110) ? "Digite sua idade." : "") && ok;
+    ok = erro("aceite", !$("aceite").checked ? "Marque para continuar." : "") && ok;
+    return ok;
+  }
+
+  form.addEventListener("submit", function(ev){
+    ev.preventDefault();
+    if (!validar()) { var p = form.querySelector(".erro"); if (p) p.focus(); return; }
+    botao.disabled = true; botao.textContent = "Enviando…";
+
+    var dados = new URLSearchParams();
+    dados.append(CAMPOS.nome, $("nome").value.trim());
+    dados.append(CAMPOS.zap, $("zap").value.trim());
+    dados.append(CAMPOS.email, $("email").value.trim());
+    dados.append(CAMPOS.idade, String(parseInt($("idade").value, 10)));
+
+    fetch(FORM, {method:"POST", mode:"no-cors", body:dados})
+      .then(function(){ sucesso(); })
+      .catch(function(){
+        botao.disabled = false; botao.textContent = "Quero meu e-book grátis";
+        erro("aceite", "Não deu para enviar agora. Confira sua internet e tente de novo.");
+      });
+  });
+
+  function sucesso(){
+    var nome = $("nome").value.trim().split(/\s+/)[0];
+    $("primeiro").textContent = nome || "Tribo";
+    form.style.display = "none"; $("pronto").style.display = "block";
+    $("cadastro").scrollIntoView({behavior:"smooth", block:"start"});
+    var total = 2, t = 0, barra = $("barra"), cont = $("contagem");
+    var timer = setInterval(function(){
+      t += 0.1; barra.style.width = Math.min(100, t / total * 100) + "%";
+      var falta = Math.ceil(total - t);
+      cont.textContent = falta > 0 ? "Abrindo o grupo em " + falta + " segundo" + (falta > 1 ? "s" : "") + "…" : "Abrindo o grupo…";
+      if (t >= total) { clearInterval(timer); window.location.href = GRUPO; }
+    }, 100);
+    $("ir-grupo").addEventListener("click", function(){ clearInterval(timer); });
+  }
+
+  // Animação ao rolar
+  var obs = "IntersectionObserver" in window ? new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("vis"); obs.unobserve(e.target); } });
+  }, {threshold:.12}) : null;
+  document.querySelectorAll(".aparece").forEach(function(el){ obs ? obs.observe(el) : el.classList.add("vis"); });
+})();
+</script>
+</body>
+</html>
